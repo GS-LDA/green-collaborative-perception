@@ -1,0 +1,33 @@
+PASS: baseline, duty cycle, stress, thresholds, and latency tests
+ILLUSTRATIVE INPUTS, NOT MEASURED. n=4, P_fixed=40W, eta=1, v=40km/h
+Policy                  Battery W    Grid W   Total W    Mbit/s     Wh/km   gCO2e/km
+No CP                       0.000     0.000     0.000     0.000    0.0000    0.00000
+Always dense V2V           70.000     0.000    70.000    40.000    1.7500    0.43750
+Always sparse V2V          30.000     0.000    30.000     9.600    0.7500    0.18750
+Always dense MEC           22.000    32.000    54.000    60.800    1.3500    0.41750
+Adaptive V2V               13.800     0.000    13.800     4.512    0.3450    0.08625
+Adaptive hybrid            11.400     1.600    13.000     5.552    0.3250    0.08525
+
+Adaptive hybrid vs adaptive V2V: delta P (W), by n (rows) and P_fixed (cols)
+n \ P_fixed |  20W    40W    80W   120W
+ 1          |  -0.30  +0.70  +2.70  +4.70
+ 2          |  -0.80  -0.30  +0.70  +1.70
+ 4          |  -1.05  -0.80  -0.30  +0.20
+ 8          |  -1.18  -1.05  -0.80  -0.55
+
+Sensitivity at n=4, P_fixed=40W:
+P_veh,MEC,dense=22W: hybrid minus V2V = -0.800W
+P_veh,MEC,dense=32W: hybrid minus V2V = -0.300W
+P_veh,MEC,dense=38W: hybrid minus V2V = +0.000W
+P_veh,MEC,dense=40W: hybrid minus V2V = +0.100W
+P_veh,MEC,dense=50W: hybrid minus V2V = +0.600W
+blind time share   1%: difference -0.160W
+blind time share   5%: difference -0.800W
+blind time share  10%: difference -1.600W
+blind time share  20%: difference -3.200W
+Dedicated MEC m=4: 22.5W, 0.5625Wh/km
+Carbon reversal gamma_g for eta=1: 375.0g/kWh
+Carbon reversal gamma_g for eta=.9: 416.7g/kWh
+V2V latency and MEC latency (nominal): (70.0, 82.66666666666666)
+V2V latency and MEC latency (80Mb/s MEC uplink): (70.0, 107.66666666666667)
+Medium-risk-only MEC candidate at n=16 (conditional): 13.425W and 5.912Mbps
