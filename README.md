@@ -3,7 +3,8 @@
 A reproducible framework for energy, communication, and carbon break-even analysis of risk-adaptive collaborative perception in connected vehicles, comparing direct V2V and MEC-assisted vehicular AI. Developed within the Horizon Europe MSCA ASCENT project.
 
 ## Green CP
-SANAA SAUD MAHDI
+SANAA SAUD MAHDI 
+GS-LDA, AVEIRO
 
 Companion code for *Is Collaborative Perception Green? A Break-Even Analysis of Risk-Adaptive V2V and Edge-Assisted Vehicular AI*.
 
