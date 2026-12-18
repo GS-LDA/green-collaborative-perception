@@ -60,7 +60,7 @@ for cruise in (0.20, 0.50, 0.70, 0.90):
 
 ## Citation
 
-When citing the [Python model](green_cp_reproducible_model.py), include the commit SHA used for your calculations.
+When citing the [Python model](green_cp_reproducible_model.py), commit SHA used for the calculations will also be included.
 
 > S. S. Mahdi, *Green Collaborative Perception*, Python research software, GS-LDA, 2026. https://github.com/GS-LDA/green-collaborative-perception
 
