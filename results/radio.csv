@@ -1,0 +1,7 @@
+mode,PC5_or_UL_Mbit_s,capacity_limit,joint_limit,L1_ms,L2_ms
+PC5 dense,100,2,1,70.0,110.0
+PC5 dense,80,2,1,80.0,130.0
+Uu dense,120,2,1,82.7,135.3
+Uu dense,80,1,0,107.7,185.3
+PC5 sparse,100,10,7,39.6,49.2
+Uu sparse,120,8,4,44.7,59.3

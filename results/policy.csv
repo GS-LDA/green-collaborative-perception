@@ -1,0 +1,7 @@
+policy,battery_W,grid_W,Mbit_s,wall_Wh_km,gCO2e_km
+No CP,0.0,0.0,0.000,0.000,0.00000
+Always dense V2V,70.0,0.0,40.000,1.750,0.43750
+Always sparse V2V,30.0,0.0,9.600,0.750,0.18750
+Always dense MEC,22.0,32.0,60.800,1.350,0.41750
+Adaptive V2V,13.8,0.0,4.512,0.345,0.08625
+Adaptive hybrid,11.4,1.6,5.552,0.325,0.08525

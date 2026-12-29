@@ -1,0 +1,13 @@
+policy,eta,embodied_g_km,wall_Wh_km,T_E_Wh_km,T_C_Wh_km
+Adaptive V2V,1,0,0.3450,0.3450,0.3450
+Adaptive V2V,0.8721,0,0.3956,0.3450,0.3450
+Adaptive V2V,0.7958,0,0.4335,0.3450,0.3450
+Adaptive V2V,0.8721,0.010,0.3956,0.3450,0.3799
+"Hybrid, active",1,0,0.3250,0.3250,0.3410
+"Hybrid, active",0.8721,0,0.3668,0.3199,0.3338
+"Hybrid, active",0.7958,0,0.3981,0.3168,0.3296
+"Hybrid, active",0.8721,0.010,0.3668,0.3199,0.3687
+"Hybrid, dedicated",1,0,0.5625,0.5625,0.6735
+"Hybrid, dedicated",0.8721,0,0.6043,0.5270,0.6238
+"Hybrid, dedicated",0.7958,0,0.6356,0.5058,0.5942
+"Hybrid, dedicated",0.8721,0.010,0.6043,0.5270,0.6587
